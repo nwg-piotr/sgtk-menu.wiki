@@ -1,0 +1,6 @@
+- [Home](./Home)
+- [Installation](./Installation)
+- [Commands and arguments](./Commands-and-arguments)
+- [Custom menus & bars](./Custom-menus-&-bars)
+- [Custom styling](./Custom-styling)
+- [Troubleshooting](./Custom-menus-&-bars)

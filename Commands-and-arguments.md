@@ -7,8 +7,8 @@ The sgtk-menu package provides two commands:
 
 ```text
 $ sgtk-menu -h
-usage: sgtk-menu [-h] [-b | -c] [-f | -fn FN] [-a | -af AF] [-n] [-l L] [-s S]
-                    [-w W] [-d D] [-o O] [-t T] [-y Y] [-css CSS]
+usage: sgtk-menu [-h] [-b | -c] [-f | -fn FN] [-a | -af AF] [-n] [-l L] 
+                 [-s S] [-w W] [-d D] [-o O] [-t T] [-y Y] [-css CSS]
 
 GTK menu for sway, i3 and some floating WMs
 
@@ -25,18 +25,20 @@ optional arguments:
   -s S              menu icon size (min: 16, max: 48, default: 20)
   -w W              menu width in px (integer, default: screen width / 8)
   -d D              menu delay in milliseconds (default: 100; sway & i3 only)
-  -o O              overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway & i3 only)
+  -o O              overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway 
+                    & i3 only)
   -t T              sway submenu lines limit (default: 30)
   -y Y              y offset from edge to display menu at (sway & i3 only)
-  -css CSS          use alternative ~/sgtk-menu/<CSS> style sheet instead of style.css
+  -css CSS          use alternative ~/sgtk-menu/<CSS> style sheet instead 
+                    of style.css
 ```
 
 # sgtk-bar
 
 ```text
 $ sgtk-bar -h
-usage: sgtk-bar.py [-h] [-bf BF] [-bw BW] [-bh BH] [-b | -t] [-x X] [-y Y] [-v] [-p P]
-                   [-s S] [-d D] [-o O] [-css CSS]
+usage: sgtk-bar.py [-h] [-bf BF] [-bw BW] [-bh BH] [-b | -t] [-x X] [-y Y] 
+                   [-v] [-p P] [-s S] [-d D] [-o O] [-css CSS]
 
 Button bar for sgtk-menu
 

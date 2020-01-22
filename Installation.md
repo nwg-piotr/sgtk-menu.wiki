@@ -1,0 +1,60 @@
+# Arch Linux
+
+Install [sgtk-menu](https://aur.archlinux.org/packages/sgtk-menu) from AUR.
+
+# Other distributions
+
+1. Make sure you have installed all the dependencies:
+
+- gtk3
+- python (python3) >= 3.4
+- python-gobject
+- python-cairo | python-cairocffi
+- python-i3ipc
+- python-pynfo: *optionally for use in floating WMs; if the package is unavailable for your Linux distro, you may install `pynfo` with PIP*
+
+2. clone this repository
+3. edit the code below according to your python version and path, save as `sgtk-menu`, make executable and copy to your bin folder:
+
+```bash
+#!/usr/bin/env bash
+
+cd /path/to/your/clone/folder/sgtk-menu/sgtkmenu
+exec /usr/bin/python3 sgtk-menu.py "$@"
+```
+
+3. edit the code below according to your python version and path, save as `sgtk-bar`, make executable and copy to your bin folder:
+
+```bash
+#!/usr/bin/env bash
+
+cd /path/to/your/clone/folder/sgtk-menu/sgtkmenu
+exec /usr/bin/python3 sgtk-bar.py "$@"
+```
+# Usage
+
+## Sample sway key binding:
+
+```bash
+bindsym mod1+F1 exec sgtk-menu -f -a
+```
+
+## Sample i3 key binding:
+
+```bash
+bindsym Mod1+F1 exec --no-startup-id sgtk-menu -f -af appendix-i3
+```
+
+## As a replacement to Openbox menu
+
+You need to edit the mouse right click binding, e.g. like this:
+
+```xml
+<mousebind action="Press" button="Right">
+  <action name="Execute">
+    <command>sgtk-menu -f -af appendix-ob</command>
+  </action>
+</mousebind>
+```
+
+See Commands for more options.

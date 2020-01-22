@@ -2,7 +2,7 @@ When you start either `sgtk-menu` or `sgtk-bar` command, it first searches your 
 
 Default appendices:
 
-- appendix | *preconfigured for sway
+- appendix | *preconfigured for sway*
 - appendix-i3
 - appendix-ob
 

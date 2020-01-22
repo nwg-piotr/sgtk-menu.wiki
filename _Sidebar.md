@@ -5,6 +5,7 @@
     - [Launching](./Installation#launching)
 - [Commands and arguments](./Commands-and-arguments)
     - [sgtk-menu](./Commands-and-arguments#sgtk-menu)
+    - [sgtk-menu](./Commands-and-arguments#positioning)
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
 - [Custom menus & bars](./Custom-menus-&-bars)
 - [Custom styling](./Custom-styling)

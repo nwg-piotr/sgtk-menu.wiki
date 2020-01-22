@@ -9,7 +9,7 @@ The sgtk-menu package provides two commands:
 - `[-c, --center]` - center menu on the screen (sway & i3 only)
 - `[-f, --favourites]` - prepend 5 most used items *on top of the menu*
 - `[-fn FN]` - prepend `<FN>` most used items *on top of the menu*
-- `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix *default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux*
+- `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix *default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux;this way you can use a predefined file for i3 / OB or your custom one*
 - `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> *custom, json-formatted menu file, see Customization*
 - `[-n, --no-menu]` - skip menu, display appendix only *in case you'd like to display your custom menu only*
 - `[-l L]` - force language (e.g. "de" for German) *omit auto-detected system language*

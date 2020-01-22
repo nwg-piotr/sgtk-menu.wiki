@@ -10,7 +10,7 @@ The sgtk-menu package provides two commands:
 - `[-f, --favourites]` - prepend 5 most used items | *On top of the menu*
 - `[-fn FN]` - prepend `<FN>` most used items | *On top of the menu*
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix | *Default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
-- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Customization*
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Customization.*
 - `[-n, --no-menu]` - skip menu, display appendix only | *In case you'd like to display your custom menu only*
 - `[-l L]` - force language (e.g. "de" for German) | *Omit auto-detected system language*
 - `[-s S]` - menu icon size (min: 16, max: 48, default: 20)
@@ -23,8 +23,7 @@ The sgtk-menu package provides two commands:
 
 # sgtk-bar
 
--`[-h, --help]` - show this help message and exit
--`[-bf BF]` - build from file (default: ~/.config/sgtk-menu/exit)
+-`[-bf BF]` - build from file (default: ~/.config/sgtk-menu/exit) | *Default `exit` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
 -`[-bw BW]` - minimum button width (default: 90)
 -`[-bh BH]` - minimum button height (default: 90)
 -`[-b, --bottom]` - display bar at the bottom
@@ -34,8 +33,8 @@ The sgtk-menu package provides two commands:
 -`[-v, --vertical]` - arrange buttons vertically
 -`[-p P]` - button padding (default: 20)
 -`[-s S]` - icon size (min: 16, max: 48, default: 32)
--`[-d D]` - bar delay in milliseconds (default: 100; sway & i3 only)
--`[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3)
--`[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css
+-`[-d D]` - bar delay in milliseconds (default: 100; sway & i3 only) | *Wait for the overlay window to appear, before displaying the bar; increase default value if the bar doesn't position properly on your machine.*
+-`[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3) | *In case of the bar, the overlay window opacity works for all window managers*
+-`[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css  | *Override some theme settings*
 
 

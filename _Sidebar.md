@@ -4,6 +4,8 @@
     - [Other distributions](./Installation#other-distributions)
     - [Launching](./Installation#launching)
 - [Commands and arguments](./Commands-and-arguments)
+    - [sgtk-menu](./Commands-and-arguments#sgtk-menu)
+    - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
 - [Custom menus & bars](./Custom-menus-&-bars)
 - [Custom styling](./Custom-styling)
 - [Troubleshooting](./Custom-menus-&-bars)

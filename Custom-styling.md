@@ -2,7 +2,7 @@ You may use the `~/.config/sgtk-menu/style.css` file, or another one, forced wit
 
 ```css
 #separator {
-    margin: 10px;
+    margin: 10px
 }
 #button:hover {
     border-top: 1px solid #aaa;

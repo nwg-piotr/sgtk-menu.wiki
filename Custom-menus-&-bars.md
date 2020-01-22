@@ -34,7 +34,7 @@ Default `appendix-ob`, designed for Openbox, creates a 2-items long menu:
 ```
 - `name` - the item name to display
 - `exec` - command to execute
-- `icon` - system icon name or full path to an .svg file
+- `icon` - system icon name or full path to .svg file
 
 The second item executes `sgtk-bar` created from the `exit-ob` file content.
 

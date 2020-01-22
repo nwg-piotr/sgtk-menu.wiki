@@ -12,7 +12,7 @@ Default Exit button bars:
 - exit-i3
 - exit-ob
 
-If you only use a single window manager, you may adjust `appendix` end `exit` to your taste and forget other menus. Otherwise you need to use the `-af <filename>` argument for menus and `-bf <filename>` for button bars.
+If you only use a single window manager, you may edit `appendix` end `exit` to your taste and forget other menus. Otherwise you need to use the `-af <filename>` argument for menus and `-bf <filename>` for button bars.
 
 # Appendix
 

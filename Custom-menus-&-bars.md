@@ -1,4 +1,4 @@
-When you start either `sgtk-menu` or `sgtk-bar` command, it first searches your `~/.config/sgtk-menu` folder. If one of default menus is not found, it's being recreated. Default menus are json-formatted files:
+When you start either `sgtk-menu` or `sgtk-bar` command, it first searches your `~/.config/sgtk-menu` folder. If one of default menus is not found, it's being recreated, so you may safely delete them to restore defaults. Default menus are json-formatted files:
 
 Default appendices:
 

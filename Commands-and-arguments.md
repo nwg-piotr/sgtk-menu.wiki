@@ -8,7 +8,7 @@ The sgtk-menu package provides two commands:
 - `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
 - `[-c, --center]` - center menu on the screen (sway & i3 only)
 - `[-f, --favourites]` - prepend 5 most used items
-- `[-fn FN]` - prepend <FN> most used items
+- `[-fn FN]` - prepend `<FN>` most used items
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix
 - `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF>
 - `[-n, --no-menu]` - skip menu, display appendix only
@@ -23,28 +23,19 @@ The sgtk-menu package provides two commands:
 
 # sgtk-bar
 
-```text
-$ sgtk-bar -h
-usage: sgtk-bar.py [-h] [-bf BF] [-bw BW] [-bh BH] [-b | -t] [-x X] [-y Y] 
-                   [-v] [-p P] [-s S] [-d D] [-o O] [-css CSS]
+-`[-h, --help]` - show this help message and exit
+-`[-bf BF]` - build from file (default: ~/.config/sgtk-menu/exit)
+-`[-bw BW]` - minimum button width (default: 90)
+-`[-bh BH]` - minimum button height (default: 90)
+-`[-b, --bottom]` - display bar at the bottom
+-`[-t, --top]` - display bar at the top
+-`[-x X]` - horizontal offset from edge
+-`[-y Y]` - vertical offset from edge
+-`[-v, --vertical]` - arrange buttons vertically
+-`[-p P]` - button padding (default: 20)
+-`[-s S]` - icon size (min: 16, max: 48, default: 32)
+-`[-d D]` - bar delay in milliseconds (default: 100; sway & i3 only)
+-`[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3)
+-`[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css
 
-Button bar for sgtk-menu
-
-optional arguments:
-  -h, --help      show this help message and exit
-  -bf BF          build from file (default: ~/.config/sgtk-menu/exit)
-  -bw BW          minimum button width (default: 90)
-  -bh BH          minimum button height (default: 90)
-  -b, --bottom    display bar at the bottom
-  -t, --top       display bar at the top
-  -x X            horizontal offset from edge
-  -y Y            vertical offset from edge
-  -v, --vertical  arrange buttons vertically
-  -p P            button padding (default: 20)
-  -s S            icon size (min: 16, max: 48, default: 32)
-  -d D            bar delay in milliseconds (default: 100; sway & i3 only)
-  -o O            overlay opacity (min: 0.0, max: 1.0, default: 0.3)
-  -css CSS        use alternative ~/.config/sgtk-menu/<CSS> style sheet
-                  instead of style.css
-```
 

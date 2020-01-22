@@ -15,7 +15,7 @@ The sgtk-menu package provides two commands:
 
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix | *Default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
 
-- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Customization.*
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Custom menus.*
 
 - `[-n, --no-menu]` - skip menu, display appendix only | *In case you'd like to display your custom menu only*
 

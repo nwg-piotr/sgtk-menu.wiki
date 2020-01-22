@@ -9,5 +9,6 @@
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
 - [Custom menus & bars](./Custom-menus-&-bars)
     - [Appendix](./Custom-menus-&-bars#appendix)
+    - [Button bar](./Custom-menus-&-bars#button-bar)
 - [Custom styling](./Custom-styling)
 - [Troubleshooting](./Custom-menus-&-bars)

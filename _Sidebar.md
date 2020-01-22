@@ -1,6 +1,6 @@
 - [Home](./Home)
 - [Installation](./Installation)
-    -[Arch Linux](./arch-linux)
+    - [Arch Linux](./Arch-Linux)
 - [Commands and arguments](./Commands-and-arguments)
 - [Custom menus & bars](./Custom-menus-&-bars)
 - [Custom styling](./Custom-styling)

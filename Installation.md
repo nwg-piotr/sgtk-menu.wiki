@@ -2,6 +2,40 @@
 
 Install [sgtk-menu](https://aur.archlinux.org/packages/sgtk-menu) from AUR.
 
+A package in the development version may be built with the PKGBUILD like this:
+
+```bash
+# Maintainer: Piotr Miller <nwg.piotr@gmail.com>
+
+pkgname=sgtk-menu-git
+pkgver=0.8.0.r2.ge96733a
+pkgrel=1
+pkgdesc="GTK menu for sway, i3 and some floating WMs (development version)"
+arch=('x86_64')
+url="https://github.com/nwg-piotr/sgtk-menu"
+license=('GPL3')
+conflicts=('sgtk-menu')
+provides=('sgtk-menu')
+depends=('gtk3' 'python' 'python-gobject' 'python-cairo' 'python-i3ipc')
+optdepends=('python-pynput: for positioning in floating window managers')
+
+source=("git+https://github.com/nwg-piotr/sgtk-menu.git")
+md5sums=('SKIP')
+
+pkgver() {
+  cd sgtk-menu
+  git describe --long --tags | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g'
+}
+
+package() {
+  cd sgtk-menu
+  /usr/bin/python setup.py install --root="$pkgdir/" --optimize=1
+  install -D -m 755 dist/sgtk-menu-arch "$pkgdir"/usr/bin/sgtk-menu
+  install -D -m 755 dist/sgtk-bar-arch "$pkgdir"/usr/bin/sgtk-bar
+}
+
+``` 
+
 # Other distributions
 
 1. Make sure you have installed all the dependencies:

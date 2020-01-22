@@ -2,7 +2,7 @@
 
 Install [sgtk-menu](https://aur.archlinux.org/packages/sgtk-menu) from AUR.
 
-A package in the development version may be built with the PKGBUILD like this:
+PKGBUILD for the development version:
 
 ```bash
 # Maintainer: Piotr Miller <nwg.piotr@gmail.com>

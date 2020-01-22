@@ -36,6 +36,8 @@ Default `appendix-ob`, designed for Openbox, creates a 2-items long menu:
 - `exec` - command to execute
 - `icon` - system icon name or full path to an .svg file
 
+The second item executes `sgtk-bar` created from the `exit-ob` file content.
+
 # Button bar
 
 Default button bar for sway (`exit`) creates 4 buttons, and displays them horizontally in the center of the screen:
@@ -64,5 +66,3 @@ Default button bar for sway (`exit`) creates 4 buttons, and displays them horizo
   }
 ]
 ```
-
-The second item executes `sgtk-bar` 

@@ -11,4 +11,4 @@
     - [Appendix](./Custom-menus-&-bars#appendix)
     - [Button bar](./Custom-menus-&-bars#button-bar)
 - [Custom styling](./Custom-styling)
-- [Troubleshooting](./Custom-menus-&-bars)
+- [Troubleshooting](./Troubleshooting)

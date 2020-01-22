@@ -6,19 +6,33 @@ The sgtk-menu package provides two commands:
 # sgtk-menu
 
 - `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
+
 - `[-c, --center]` - center menu on the screen (sway & i3 only)
+
 - `[-f, --favourites]` - prepend 5 most used items | *On top of the menu*
+
 - `[-fn FN]` - prepend `<FN>` most used items | *On top of the menu*
+
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix | *Default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
+
 - `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Customization.*
+
 - `[-n, --no-menu]` - skip menu, display appendix only | *In case you'd like to display your custom menu only*
+
 - `[-l L]` - force language (e.g. "de" for German) | *Omit auto-detected system language*
+
 - `[-s S]` - menu icon size (min: 16, max: 48, default: 20)
+
 - `[-w W]` - menu width in px (integer, default: screen width / 8)
+
 - `[-d D]` - menu delay in milliseconds (default: 100; sway & i3 only) | *Wait for the overlay window to appear, before displaying the menu; increase default value if the menu doesn't position properly on your machine.*
+
 - `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway & i3 only)
+
 - `[-t T]` - sway submenu lines limit (default: 30) | *On sway 1.2 Gtk.Menu partially freezes if the menu height exceeds the screen height; this is to override the issue; if 30 lines don't fit in your screen, decrease the value*
+
 - `[-y Y]` - y offset from edge to display menu at (sway & i3 only) | *E.g. in case you'd like the menu not to cover the panel*
+
 - `[-css CSS]` - use alternative ~/sgtk-menu/<CSS> style sheet instead of style.css | *Override some theme settings*
 
 # sgtk-bar

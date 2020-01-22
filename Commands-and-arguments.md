@@ -5,4 +5,6 @@ The sgtk-menu package provides two commands:
 
 # sgtk-menu
 
+# sgtk-bar
+
 

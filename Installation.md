@@ -31,7 +31,7 @@ exec /usr/bin/python3 sgtk-menu.py "$@"
 cd /path/to/your/clone/folder/sgtk-menu/sgtkmenu
 exec /usr/bin/python3 sgtk-bar.py "$@"
 ```
-# Usage
+# Launching
 
 ## Sample sway key binding:
 

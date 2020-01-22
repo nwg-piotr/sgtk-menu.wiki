@@ -24,6 +24,7 @@ The sgtk-menu package provides two commands:
 # sgtk-bar
 
 -`[-bf BF]` - build from file (default: ~/.config/sgtk-menu/exit) | *Default `exit` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
+
 -`[-bw BW]` - minimum button width (default: 90)
 -`[-bh BH]` - minimum button height (default: 90)
 -`[-b, --bottom]` - display bar at the bottom

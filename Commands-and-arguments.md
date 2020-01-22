@@ -5,33 +5,21 @@ The sgtk-menu package provides two commands:
 
 # sgtk-menu
 
-```text
-$ sgtk-menu -h
-usage: sgtk-menu [-h] [-b | -c] [-f | -fn FN] [-a | -af AF] [-n] [-l L] 
-                 [-s S] [-w W] [-d D] [-o O] [-t T] [-y Y] [-css CSS]
-
-GTK menu for sway, i3 and some floating WMs
-
-optional arguments:
-  -h, --help        show this help message and exit
-  -b, --bottom      display menu at the bottom (sway & i3 only)
-  -c, --center      center menu on the screen (sway & i3 only)
-  -f, --favourites  prepend 5 most used items
-  -fn FN            prepend <FN> most used items
-  -a, --append      append custom menu from ~/.config/sgtk-menu/appendix
-  -af AF            append custom menu from ~/.config/sgtk-menu/<AF>
-  -n, --no-menu     skip menu, display appendix only
-  -l L              force language (e.g. "de" for German)
-  -s S              menu icon size (min: 16, max: 48, default: 20)
-  -w W              menu width in px (integer, default: screen width / 8)
-  -d D              menu delay in milliseconds (default: 100; sway & i3 only)
-  -o O              overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway 
-                    & i3 only)
-  -t T              sway submenu lines limit (default: 30)
-  -y Y              y offset from edge to display menu at (sway & i3 only)
-  -css CSS          use alternative ~/sgtk-menu/<CSS> style sheet instead 
-                    of style.css
-```
+- `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
+- `[-c, --center]` - center menu on the screen (sway & i3 only)
+- `[-f, --favourites]` - prepend 5 most used items
+- `[-fn FN]` - prepend <FN> most used items
+- `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF>
+- `[-n, --no-menu]` - skip menu, display appendix only
+- `[-l L]` - force language (e.g. "de" for German)
+- `[-s S]` - menu icon size (min: 16, max: 48, default: 20)
+- `[-w W]` - menu width in px (integer, default: screen width / 8)
+- `[-d D]` - menu delay in milliseconds (default: 100; sway & i3 only)
+- `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway & i3 only)
+- `[-t T]` - sway submenu lines limit (default: 30)
+- `[-y Y]` - y offset from edge to display menu at (sway & i3 only)
+- `[-css CSS]` - use alternative ~/sgtk-menu/<CSS> style sheet instead of style.css
 
 # sgtk-bar
 

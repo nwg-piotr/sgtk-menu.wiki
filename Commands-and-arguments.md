@@ -36,5 +36,3 @@ The sgtk-menu package provides two commands:
 -`[-d D]` - bar delay in milliseconds (default: 100; sway & i3 only) | *Wait for the overlay window to appear, before displaying the bar; increase default value if the bar doesn't position properly on your machine.*
 -`[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3) | *In case of the bar, the overlay window opacity works for all window managers*
 -`[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css  | *Override some theme settings*
-
-

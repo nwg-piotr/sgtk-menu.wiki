@@ -8,6 +8,6 @@
         - [Positioning](./Commands-and-arguments#positioning)
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
 - [Custom menus & bars](./Custom-menus-&-bars)
-    - [Custom menus & bars](./Custom-menus-&-bars#appendix)
+    - [Appendix](./Custom-menus-&-bars#appendix)
 - [Custom styling](./Custom-styling)
 - [Troubleshooting](./Custom-menus-&-bars)

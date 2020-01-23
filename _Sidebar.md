@@ -8,7 +8,7 @@
         - [Positioning](./Commands-and-arguments#positioning)
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
 - [Templates](./Templates)
-    - [Appendix](./Templatess#appendix)
+    - [Appendix](./Templates#appendix)
     - [Button bar](./Templates#button-bar)
 - [Custom styling](./Custom-styling)
 - [Troubleshooting](./Troubleshooting)

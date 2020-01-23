@@ -47,13 +47,13 @@ package() {
 - python-i3ipc
 - python-pynfo: *optionally for use in floating WMs; if the package is unavailable for your Linux distro, you may install `pynfo` with PIP*
 
-2. clone this repository
+2. download and unpack a tarball from the [latest release](https://github.com/nwg-piotr/sgtk-menu/releases/latest)
 3. edit the script below according to your python version and path, save as `sgtk-menu`, make executable and copy to your bin folder:
 
 ```bash
 #!/usr/bin/env bash
 
-cd /path/to/your/clone/folder/sgtk-menu/sgtkmenu
+cd /path/to/unpacked/folder/sgtk-menu/sgtkmenu
 exec /usr/bin/python3 sgtk-menu.py "$@"
 ```
 
@@ -62,7 +62,7 @@ exec /usr/bin/python3 sgtk-menu.py "$@"
 ```bash
 #!/usr/bin/env bash
 
-cd /path/to/your/clone/folder/sgtk-menu/sgtkmenu
+cd /path/to/unpacked/folder/sgtk-menu/sgtkmenu
 exec /usr/bin/python3 sgtk-bar.py "$@"
 ```
 # Launching

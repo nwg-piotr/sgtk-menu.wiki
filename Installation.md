@@ -45,7 +45,9 @@ package() {
 - python-gobject
 - python-cairo | python-cairocffi
 - python-i3ipc
-- python-pynfo: *optionally for use in floating WMs; if the package is unavailable for your Linux distro, you may install `pynfo` with PIP*
+- python-enum-compat
+- python-setuptools (make)
+- python-pynfo: *optionally for use in floating WMs*
 
 2. download and unpack a tarball from the [latest release](https://github.com/nwg-piotr/sgtk-menu/releases/latest);
 3. Change (`cd`) to the new directory, and then, on the command line, enter:

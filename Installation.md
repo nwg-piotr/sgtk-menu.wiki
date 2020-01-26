@@ -16,7 +16,8 @@ url="https://github.com/nwg-piotr/sgtk-menu"
 license=('GPL3')
 conflicts=('sgtk-menu')
 provides=('sgtk-menu')
-depends=('gtk3' 'python' 'python-gobject' 'python-cairo' 'python-i3ipc')
+depends=('gtk3' 'python' 'python-gobject' 'python-cairo' 'python-i3ipc' 'python-enum-compat')
+makedepends=('python-setuptools')
 optdepends=('python-pynput: for positioning in floating window managers')
 
 source=("git+https://github.com/nwg-piotr/sgtk-menu.git")
@@ -30,8 +31,6 @@ pkgver() {
 package() {
   cd sgtk-menu
   /usr/bin/python setup.py install --root="$pkgdir/" --optimize=1
-  install -D -m 755 dist/sgtk-menu-arch "$pkgdir"/usr/bin/sgtk-menu
-  install -D -m 755 dist/sgtk-bar-arch "$pkgdir"/usr/bin/sgtk-bar
 }
 
 ``` 

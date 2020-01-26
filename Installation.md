@@ -40,14 +40,14 @@ package() {
 
 1. Make sure you have installed all the dependencies:
 
-- gtk3
-- python (python3) >= 3.4
-- python-gobject
-- python-cairo | python-cairocffi
-- python-i3ipc
-- python-enum-compat
-- python-setuptools (make)
-- python-pynfo: *optionally for use in floating WMs*
+    - gtk3
+    - python (python3) >= 3.4
+    - python-gobject
+    - python-cairo | python-cairocffi
+    - python-i3ipc
+    - python-enum-compat
+    - python-setuptools (make)
+    - python-pynfo: *optionally for use in floating WMs*
 
 2. download and unpack a tarball from the [latest release](https://github.com/nwg-piotr/sgtk-menu/releases/latest);
 3. Change (`cd`) to the new directory, and then, on the command line, enter:

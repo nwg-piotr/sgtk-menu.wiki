@@ -49,7 +49,7 @@ package() {
     - python-pynfo: *optionally for use in floating WMs*
 
 2. download and unpack a tarball from the [latest release](https://github.com/nwg-piotr/sgtk-menu/releases/latest);
-3. Change (`cd`) to the new directory, and then, on the command line, enter:
+3. change (`cd`) to the new directory, and then, on the command line, enter:
 ```
 python3 setup.py install --user
 ```

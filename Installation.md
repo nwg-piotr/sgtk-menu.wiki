@@ -1,3 +1,5 @@
+[![Packaging status](https://repology.org/badge/vertical-allrepos/sgtk-menu.svg)](https://repology.org/project/sgtk-menu/versions)
+
 # Arch Linux
 
 Install [sgtk-menu](https://aur.archlinux.org/packages/sgtk-menu) from AUR.

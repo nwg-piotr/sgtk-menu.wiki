@@ -14,6 +14,6 @@ You may use the `~/.config/sgtk-menu/style.css` file, or another one, forced wit
 
 Widgets are named as below:
 
-![css-styling](http://nwg.pl/Lychee/uploads/big/3e2faa61abc70c89e277b7a54aa8e392.png)
+![css-styling](http://nwg.pl/Lychee/uploads/big/784bb206eebcb3d10994cfbf941bc0f1.png)
 
 For styling button bars, the only name available is `#button`.

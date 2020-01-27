@@ -4,11 +4,24 @@ You may use the `~/.config/sgtk-menu/style.css` file, or another one, forced wit
 #separator {
     margin: 10px
 }
+#separator {
+    margin: 10px;
+}
+#menu {
+    background-color: #a3bfce
+}
+#submenu {
+    background-color: #a3bfce
+}
+#button {
+    background-color: #a3bfce
+}
 #button:hover {
-    border-top: 1px solid #aaa;
-    border-left: 1px solid #aaa;
-    border-right: 1px solid #111;
-    border-bottom: 1px solid #111
+    background-color: #aeccdd
+}
+#button:focus {
+    background-color: #337eff;
+    color: #eee
 }
 ```
 

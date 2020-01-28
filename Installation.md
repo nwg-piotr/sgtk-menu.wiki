@@ -45,8 +45,6 @@ package() {
     - python (python3) >= 3.4
     - python-gobject
     - python-cairo | python-cairocffi
-    - python-i3ipc
-    - python-enum-compat
     - python-setuptools (make)
     - python-pynfo: *optionally for use in floating WMs*
 

@@ -13,20 +13,29 @@ You may use the `~/.config/sgtk-menu/style.css` file, or another one, forced wit
 #submenu {
     background-color: #a3bfce
 }
-#button {
-    background-color: #a3bfce
-}
-#button:hover {
-    background-color: #aeccdd
-}
-#button:focus {
-    background-color: #337eff;
-    color: #eee
-}
 ```
 
 Widgets are named as below:
 
 ![css-styling](http://nwg.pl/Lychee/uploads/big/784bb206eebcb3d10994cfbf941bc0f1.png)
 
-For styling button bars, the only name available is `#button`.
+To customize button bar styling, use names `#bar` and `#button`.
+
+![button=bar-styling](http://nwg.pl/Lychee/uploads/big/ff1c1a8b02e0e3d7217e1d474761a68f.png)
+
+```css
+#bar {
+    background-color: rgba(86, 100, 138, 0.5);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#button:hover {
+    background-color: #8399d3
+}
+#button:focus {
+    background-color: #56648a;
+    color: #eee
+}
+```

@@ -4,9 +4,6 @@ You may use the `~/.config/sgtk-menu/style.css` file, or another one, forced wit
 #separator {
     margin: 10px
 }
-#separator {
-    margin: 10px;
-}
 #menu {
     background-color: #a3bfce
 }

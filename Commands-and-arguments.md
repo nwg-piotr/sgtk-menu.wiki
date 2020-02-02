@@ -11,7 +11,7 @@ The sgtk-menu package provides three commands:
 - `[-f, --favourites]` - prepend 5 most used items | *On top of the menu*
 - `[-fn FN]` - prepend `<FN>` most used items | *On top of the menu*
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix | *Default `appendix` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
-- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF> | *Custom, json-formatted menu file, see Custom menus.*
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/`<AF>` | *Custom, json-formatted menu file, see Custom menus.*
 - `[-n, --no-menu]` - skip menu, display appendix only | *In case you'd like to display your custom menu only*
 - `[-l L]` - force language (e.g. "de" for German) | *Omit auto-detected system language*
 - `[-s S]` - menu icon size (min: 16, max: 48, default: 20)

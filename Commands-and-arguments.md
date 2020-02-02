@@ -38,6 +38,22 @@ The sgtk-menu package provides two commands:
 - `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3) | *In case of the bar, the overlay window opacity works for all window managers*
 - `[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css  | *Override some theme settings*
 
+# sgtk-dmenu
+
+*beta stage of development in v1.1.0*
+
+- `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
+- `[-c, --center]` - center menu on the screen (sway & i3 only)
+- `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF>
+- `[-s S]` - menu icon size (min: 16, max: 48, default: 20)
+- `[-w W]` - menu width in px (integer, default: screen width / 8)
+- `[-d D]` - menu delay in milliseconds (default: 100; sway & i3 only)
+- `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3; sway & i3 only)
+- `[-t T]` - lines limit (default: 20)
+- `[-y Y]` - y offset from edge to display menu at (sway & i3 only)
+- `[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css
+
 ## Positioning
 
 On sway and i3 the default menu position it top left corner. Use `-b` or `-c` to place it at the bottom or in the center of the screen. Use `[-y <Y>]` argument to add a vertical offset from the edge. On floating WMs the `-b` and `-c` arguments will be ignored. The menu position will always follow the mouse pointer, provided that you installed the python-pynput package.

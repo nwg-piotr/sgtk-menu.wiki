@@ -21,10 +21,6 @@ The sgtk-menu package provides two commands:
 - `[-y Y]` - y offset from edge to display menu at (sway & i3 only) | *E.g. in case you'd like the menu not to cover the panel*
 - `[-css CSS]` - use alternative ~/sgtk-menu/<CSS> style sheet instead of style.css | *Override some theme settings*
 
-## Positioning
-
-On sway and i3 the default menu position it top left corner. Use -b or -c to place it at the bottom or in the center of the screen. Use [-y <Y>] argument to add a vertical offset from the edge. On floating WMs the -b and -c arguments will be ignored. The menu position will always follow the mouse pointer, provided that you installed the python-pynput package.
-
 # sgtk-bar
 
 - `[-bf BF]` - build from file (default: ~/.config/sgtk-menu/exit) | *Default `exit` file runs the Exit menu bar w/ commands suitable for sway on Arch Linux; this way you can use a predefined file for i3 / OB or your custom one.*
@@ -41,3 +37,7 @@ On sway and i3 the default menu position it top left corner. Use -b or -c to pla
 - `[-d D]` - bar delay in milliseconds (default: 100; sway & i3 only) | *Wait for the overlay window to appear, before displaying the bar; increase default value if the bar doesn't position properly on your machine.*
 - `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.3) | *In case of the bar, the overlay window opacity works for all window managers*
 - `[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css  | *Override some theme settings*
+
+## Positioning
+
+On sway and i3 the default menu position it top left corner. Use `-b` or `-c` to place it at the bottom or in the center of the screen. Use `[-y <Y>]` argument to add a vertical offset from the edge. On floating WMs the `-b` and `-c` arguments will be ignored. The menu position will always follow the mouse pointer, provided that you installed the python-pynput package.

@@ -1,4 +1,4 @@
-The sgtk-menu package provides two commands:
+The sgtk-menu package provides three commands:
 
 - `sgtk-menu` - displays the system menu, organized in categories, w/ optional favourites (most used entries) above and a custom menu below;
 - `sgtk-dmenu` (beta) - displays the menu of commands found in `$PATH`, and optionally a custom menu below;

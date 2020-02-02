@@ -46,7 +46,7 @@ The sgtk-menu package provides three commands:
 - `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
 - `[-c, --center]` - center menu on the screen (sway & i3 only)
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix
-- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/<AF>
+- `[-af AF]` - append custom menu from ~/.config/sgtk-menu/`<AF>`
 - `[-s S]` - menu icon size (min: 16, max: 48, default: 20)
 - `[-w W]` - menu width in px (integer, default: screen width / 8)
 - `[-d D]` - menu delay in milliseconds (default: 100; sway & i3 only)

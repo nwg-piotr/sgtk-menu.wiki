@@ -41,7 +41,7 @@ The sgtk-menu package provides three commands:
 
 # sgtk-dmenu
 
-*beta stage of development in v1.1.0*
+*beta stage of development in v1.1.2*
 
 - `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
 - `[-c, --center]` - center menu on the screen (sway & i3 only)

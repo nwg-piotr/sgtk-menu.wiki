@@ -2,7 +2,8 @@ The sgtk-menu package provides three commands:
 
 - `sgtk-menu` - displays the system menu, organized in categories, w/ optional favourites (most used entries) above and a custom menu below;
 - `sgtk-dmenu` (beta) - displays the menu of commands found in `$PATH`, and optionally a custom menu below;
-- `sgtk-bar` - displays a custom menu as a button bar.
+- `sgtk-bar` - displays a custom menu as a button bar;
+- `sgtk-grid` - displays a GNOME-like application grid.
 
 # sgtk-menu
 
@@ -40,8 +41,6 @@ The sgtk-menu package provides three commands:
 
 # sgtk-dmenu
 
-*beta stage of development in v1.1.2*
-
 - `[-b, --bottom]` - display menu at the bottom (sway & i3 only)
 - `[-c, --center]` - center menu on the screen (sway & i3 only)
 - `[-a, --append]` - append custom menu from ~/.config/sgtk-menu/appendix
@@ -54,6 +53,22 @@ The sgtk-menu package provides three commands:
 - `[-y Y]` - y offset from edge to display menu at (sway & i3 only)
 - `[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of style.css
 
-## Positioning
+# sgtk-grid
+
+**New in version 1.2.0**
+
+*This command comes together with the `~/.config/sgtk-menu/grid.css` style sheet, which overrides your theme settings, for the UI to look similar to the GNOME application grid. You can edit the style or leave the file empty to use your theme styling. If you just delete the file, it'll be recreated w/ default values.*
+
+- `[-c C]` - number of grid columns (default: 6)
+- `[-t T]` - top margin width in px (default: 30)
+- `[-b B]` - bottom margin width in px (default: 15)
+- `[-f]` - prepend 1 row of favourites (most used items)
+- `[-fn FN]` - prepend <FN> rows of favourites
+- `[-l L]` - force language (e.g. "de" for German)
+- `[-s S]` - menu icon size (min: 16, max: 96, default: 72)
+- `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.9)
+- `[-css CSS]` - use alternative ~/.config/sgtk-menu/<CSS> style sheet instead of grid.css
+
+## Positioning (concerns sgtk-menu and sgtk-dmenu command)
 
 On sway and i3 the default menu position it top left corner. Use `-b` or `-c` to place it at the bottom or in the center of the screen. Use `[-y <Y>]` argument to add a vertical offset from the edge. On floating WMs the `-b` and `-c` arguments will be ignored. The menu position will always follow the mouse pointer, provided that you installed the python-pynput package.

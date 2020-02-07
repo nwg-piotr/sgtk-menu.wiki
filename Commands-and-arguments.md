@@ -63,7 +63,7 @@ The sgtk-menu package provides three commands:
 - `[-t T]` - top margin width in px (default: 30)
 - `[-b B]` - bottom margin width in px (default: 15)
 - `[-f]` - prepend 1 row of favourites (most used items)
-- `[-fn FN]` - prepend <FN> rows of favourites
+- `[-fn FN]` - prepend `<FN>` rows of favourites
 - `[-l L]` - force language (e.g. "de" for German)
 - `[-s S]` - menu icon size (min: 16, max: 96, default: 72)
 - `[-o O]` - overlay opacity (min: 0.0, max: 1.0, default: 0.9)

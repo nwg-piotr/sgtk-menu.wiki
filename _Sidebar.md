@@ -7,6 +7,7 @@
     - [sgtk-menu](./Commands-and-arguments#sgtk-menu)
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
     - [sgtk-dmenu](./Commands-and-arguments#sgtk-dmenu)
+    - [sgtk-grid (beta)](./Commands-and-arguments#sgtk-grid)
     - [positioning](./Commands-and-arguments#positioning)
 - [Templates](./Templates)
     - [Appendix](./Templates#appendix)

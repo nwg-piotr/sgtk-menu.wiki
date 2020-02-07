@@ -12,7 +12,7 @@ sgtk-menu is expected to work on [sway](https://swaywm.org),  [i3](http://i3wm.o
 - [Commands and arguments](./Commands-and-arguments)
     - [sgtk-menu](./Commands-and-arguments#sgtk-menu)
     - [sgtk-bar](./Commands-and-arguments#sgtk-bar)
-    - [sgtk-dmenu (beta)](./Commands-and-arguments#sgtk-dmenu)
+    - [sgtk-dmenu](./Commands-and-arguments#sgtk-dmenu)
     - [Positioning](./Commands-and-arguments#positioning)
 - [Templates](./Templates)
     - [Appendix](./Templates#appendix)

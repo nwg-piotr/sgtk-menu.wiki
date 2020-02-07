@@ -55,7 +55,7 @@ The sgtk-menu package provides three commands:
 
 # sgtk-grid
 
-**New in version 1.2.0**
+**New in version 1.2.0, beta!**
 
 *This command comes together with the `~/.config/sgtk-menu/grid.css` style sheet, which overrides your theme settings, for the UI to look similar to the GNOME application grid. You can edit the style or leave the file empty to use your theme styling. If you just delete the file, it'll be recreated w/ default values.*
 

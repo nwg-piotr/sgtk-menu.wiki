@@ -70,7 +70,7 @@ bindsym mod1+F1 exec sgtk-menu -f -a
 bindsym Mod1+F1 exec --no-startup-id sgtk-menu -f -af appendix-i3
 ```
 
-For proper **positioning in i3**, it's recommended to add the line to the config file:
+For proper **positioning in i3**, it's recommended to add the following line to the config file:
 
 > for_window [title="~sgtk-"] border none, floating enable
 

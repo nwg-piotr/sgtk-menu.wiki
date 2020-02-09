@@ -44,7 +44,7 @@ package() {
     - python (python3) >= 3.4
     - python-gobject
     - python-cairo | python-cairocffi
-    - python-setuptools (make)
+    - python-setuptools
     - python-pynfo: *optionally for use in floating WMs*
 
 2. download and unpack a tarball from the [latest release](https://github.com/nwg-piotr/sgtk-menu/releases/latest);

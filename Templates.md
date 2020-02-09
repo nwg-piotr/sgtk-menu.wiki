@@ -14,6 +14,9 @@ Default Exit button bars:
 
 If you only use a single window manager, you may edit `appendix` end `exit` to your taste and forget other menus. Otherwise you need to use the `-af <filename>` argument for menus and `-bf <filename>` for button bars.
 
+Since the 1.2.4 version you'll also find the `icon-missing.svg` in the folder. It's being used in case the icon
+is not found or undefined. You may replace it with own graphics if you don't like the gray square with a question mark inside.
+
 # Appendix
 
 Default `appendix-ob`, designed for Openbox, creates a 2-items long menu:

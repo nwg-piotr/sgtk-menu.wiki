@@ -18,8 +18,7 @@ url="https://github.com/nwg-piotr/sgtk-menu"
 license=('GPL3')
 conflicts=('sgtk-menu')
 provides=('sgtk-menu')
-depends=('gtk3' 'python' 'python-gobject' 'python-cairo')
-makedepends=('python-setuptools')
+depends=('gtk3' 'python' 'python-gobject' 'python-cairo' 'python-setuptools')
 optdepends=('python-pynput: for positioning in floating window managers')
 
 source=("git+https://github.com/nwg-piotr/sgtk-menu.git")

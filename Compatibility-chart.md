@@ -1,5 +1,5 @@
 
-Valid for versions >= 1.2.5
+**Valid for versions >= 1.2.5**
 
 | Feature / WM  | menu   | dmenu   | grid     | bar   | notes                                                 |
 | ------------- | ------ | ------- | -------- | ----- | ---------------------------------------------         |

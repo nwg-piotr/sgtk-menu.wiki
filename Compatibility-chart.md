@@ -1,7 +1,7 @@
 
 | Feature / WM  | menu   | dmenu   | grid     | bar   | notes                                                 |
 | ------------- | ------ | ------- | -------- | ----- | ---------------------------------------------         |
-| sway          | +      | +       | +        | +     | Overlay mode, display menu at `[-p]`ointer unavailable |
+| sway          | +      | +       | +        | +     | Overlay mode - display menu at `[-p]`ointer unavailable |
 | i3            | +      | +       | +        | +     |                                                       |
 | Openbox       | +      | +       | +        | +     |                                                       |
 | FVMW          | +      | +       | +        | +     | `[-y]` offset from edge unreliable                   |

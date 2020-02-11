@@ -10,4 +10,4 @@
 | yaxwm 0.1     | +/-    | +/-     | +        | +     | Display at the `[-b]`ottom works wrong; troublesome on dual display |
 | qtile         | -      | -       | -        | -     |                                                       |
 
-**(+)** - works well; **(+/-)** - partially works; **(-)** - does not work
+**(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work

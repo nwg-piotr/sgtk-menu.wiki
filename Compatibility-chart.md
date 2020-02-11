@@ -5,5 +5,5 @@
 | i3            | +      | +       | +        | +     |                                                       |
 | Openbox       | +      | +       | +        | +     |                                                       |
 | FVMW          | +      | +       | +        | +     | `[-y]` offset from edge unavailable                   |
-| qtile         | -      | -       | -        | -     |                                                       |
-| yaxwm         | +/-    | +/-     | +        | +     | `[-b]` works wrong; troublesome on dual display       |           
+| yaxwm         | +/-    | +/-     | +        | +     | Display at the `[-b]`ottom works wrong; troublesom on dual display   |
+| qtile         | -      | -       | -        | -     |                                                       |           

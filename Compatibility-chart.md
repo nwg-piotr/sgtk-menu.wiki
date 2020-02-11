@@ -6,7 +6,7 @@
 | sway          | +      | +       | +        | +     | Overlay mode - display menu at `[-p]`ointer unavailable |
 | i3            | +      | +       | +        | +     |                                                       |
 | Openbox       | +      | +       | +        | +     |                                                       |
-| FVMW          | +      | +       | +        | +     | `[-y]` offset from the edge unreliable                   |
+| FVWM          | +      | +       | +        | +     | `[-y]` offset from the edge unreliable                   |
 | yaxwm 0.1     | +/-    | +/-     | +        | +     | Display at the `[-b]`ottom works wrong; troublesome on dual display |
 | qtile         | -      | -       | -        | -     |                                                       |
 

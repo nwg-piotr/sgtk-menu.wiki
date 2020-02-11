@@ -8,4 +8,10 @@
 | Openbox       | +      | +       | +        | +     |                                                       |
 | FVMW          | +      | +       | +        | +     | `[-y]` offset from the edge unreliable                   |
 | yaxwm 0.1     | +/-    | +/-     | +        | +     | Display at the `[-b]`ottom works wrong; troublesome on dual display |
-| qtile         | -      | -       | -        | -     |                                                       |           
+| qtile         | -      | -       | -        | -     |                                                       |
+
+**(+)** - works well
+
+**(+/-)** - partially works
+
+**(-)** - does not work

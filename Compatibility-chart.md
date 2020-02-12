@@ -8,7 +8,7 @@
 | dwm           | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |                                               |
 | FVWM          | +      | +       | +        | +     |                                               |
-| yaxwm 0.1     | +/-    | +/-     | +        | +     | menu/dmenu always centered horizontally on secondary display |
+| yaxwm 0.1     | +/-    | +/-     | +        | +     | on secondary display menu/dmenu always centered horizontally |
 | qtile         | -      | -       | -        | -     |                                               |
 | XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
 | GNOME         | -      | -       | +        | +     |                                               |

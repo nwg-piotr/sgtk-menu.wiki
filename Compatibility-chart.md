@@ -5,6 +5,7 @@
 | ------------- | ------ | ------- | -------- | ----- | --------------------------------------------- |
 | sway          | +      | +       | +        | +     | Overlay mode - display menu at `[-p]`ointer unavailable |
 | i3            | +      | +       | +        | +     |                                               |
+| dwm           | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |                                               |
 | FVWM          | +      | +       | +        | +     |                                               |
 | yaxwm 0.1     | +/-    | +/-     | +        | +     | menu/dmenu always centered horizontally on secondary display |

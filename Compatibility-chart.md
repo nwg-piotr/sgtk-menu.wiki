@@ -7,7 +7,7 @@
 | i3            | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |                                               |
 | FVWM          | +      | +       | +        | +     |                                               |
-| yaxwm 0.1     | +/-    | +/-     | +        | +     | More testing needed                           |
+| yaxwm 0.1     | +/-    | +/-     | +        | +     | menu/dmenu always centered horizontally on secondary display |
 | qtile         | -      | -       | -        | -     |                                               |
 | XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
 | GNOME         | -      | -       | +        | +     |                                               |

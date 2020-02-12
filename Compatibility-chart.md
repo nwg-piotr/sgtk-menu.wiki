@@ -11,3 +11,5 @@
 | qtile         | -      | -       | -        | -     |                                               |
 
 **(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work
+
+On every X11 WM you need a compositor to enable transparency.

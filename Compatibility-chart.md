@@ -9,7 +9,7 @@
 | FVWM          | +      | +       | +        | +     |                                               |
 | yaxwm 0.1     | +/-    | +/-     | +        | +     | More testing needed                           |
 | qtile         | -      | -       | -        | -     |                                               |
-| XFCE          | +/-    | +/-     | +        | +     | `[-y]` margin takes unexpected values           |
+| XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
 | GNOME         | -      | -       | +        | +     |                                               |
 
 **(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work

@@ -5,14 +5,18 @@
 | ------------- | ------ | ------- | -------- | ----- | --------------------------------------------- |
 | sway          | +      | +       | +        | +     | Overlay mode - display menu at `[-p]`ointer unavailable |
 | i3            | +      | +       | +        | +     |                                               |
-| dwm           | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |                                               |
 | FVWM          | +      | +       | +        | +     |                                               |
-| yaxwm 0.1     | +/-    | +/-     | +        | +     | on secondary display menu/dmenu always centered horizontally |
+| dwm           | +      | +       | +        | +     | *see notes below                              |
+| yaxwm 0.1     | +      | +       | +        | +     | *see notes below                              |
 | qtile         | -      | -       | -        | -     |                                               |
 | XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
 | GNOME         | -      | -       | +        | +     |                                               |
 
 **(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work
 
-On every X11 WM you need a compositor to enable transparency.
+# Transparency
+On every X11 WM you need a compositor like Compton to enable transparency.
+
+# dwm, yaxwm
+For proper positioning of menu / dmenu on secondary display you need to set the `DESKTOP_SESSION` variable. It means: run the window manager from a Desktop Manager.

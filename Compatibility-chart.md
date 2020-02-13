@@ -19,4 +19,4 @@
 On every X11 WM you need a compositor like Compton to enable transparency.
 
 # dwm, yaxwm
-For proper positioning of menu / dmenu on secondary display you need to set the `DESKTOP_SESSION` variable. It means: run the window manager from a Desktop Manager.
+For proper positioning of menu / dmenu on secondary display, you need to set the `DESKTOP_SESSION` variable. It means: run the window manager from a Desktop Manager.

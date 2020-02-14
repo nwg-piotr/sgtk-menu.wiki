@@ -18,3 +18,4 @@ Welcome to the sgtk-menu wiki!
     - [Button bar](./Templates#button-bar)
 - [Custom styling](./Custom-styling)
 - [Troubleshooting](./Troubleshooting)
+- [Compatibility chart](./Compatibility-chart)

@@ -19,4 +19,4 @@
 On every X11 WM you need a compositor like Compton to enable transparency.
 
 # tint2 & Openbox
-In Openbox menu / dmenu positioning at the bottom w/ `[-y <margin>]` happens to me to be unexpected, if a bottom panel is turned on; remember you can use negative `[-y]` values.
+In Openbox menu / dmenu positioning at the bottom happens to me to be unexpected, if a bottom panel is turned on; remember you can use negative `[-y]` values.

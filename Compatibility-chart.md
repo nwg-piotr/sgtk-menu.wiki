@@ -10,8 +10,8 @@
 | dwm           | +      | +       | +        | +     |                               |
 | yaxwm 0.1     | +      | +       | +        | +     |                               |
 | qtile         | +      | +       | +        | +     | `auto_fullscreen` must be set `True`          |
-| XFCE          | +/-    | +/-     | +        | +     |                               |
-| GNOME (Xorg)  | -      | -       | +        | +     |                                               |
+| XFCE          | +      | +       | +        | +     |                               |
+| GNOME (Xorg)  | +      | +       | +        | +     |                                               |
 
 **(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work
 

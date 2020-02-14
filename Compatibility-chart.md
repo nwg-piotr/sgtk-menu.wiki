@@ -3,7 +3,7 @@
 
 | Feature / WM (DE) | menu   | dmenu   | grid     | bar   | notes                                     |
 | ------------- | ------ | ------- | -------- | ----- | --------------------------------------------- |
-| sway          | +      | +       | +        | +     | Display at `[-p]`ointer unavailable      |
+| sway          | +      | +       | +        | +     | display at `[-p]`ointer unavailable      |
 | i3            | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |  see tint2 & Openbox below                    |
 | FVWM          | +      | +       | +        | +     |                                               |

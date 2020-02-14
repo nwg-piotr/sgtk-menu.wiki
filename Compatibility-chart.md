@@ -9,7 +9,7 @@
 | FVWM          | +      | +       | +        | +     |                                               |
 | dwm           | +      | +       | +        | +     | *see notes below                              |
 | yaxwm 0.1     | +      | +       | +        | +     | *see notes below                              |
-| qtile         | -      | -       | -        | -     |                                               |
+| qtile         | +      | +       | +        | +     | `auto_fullscreen` must be set `True`          |
 | XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
 | GNOME         | -      | -       | +        | +     |                                               |
 

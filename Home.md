@@ -1,7 +1,5 @@
 Welcome to the sgtk-menu wiki!
 
-**Information on these wiki pages applies to version 0.8.0 and above.**
-
 - [Home](./Home)
 - [Installation](./Installation)
     - [Arch Linux](./Installation#arch-linux)

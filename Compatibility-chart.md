@@ -1,16 +1,16 @@
 
 **Valid for versions >= 1.2.5**
 
-| Feature / WM (DE) | menu   | dmenu   | grid     | bar   | notes                                         |
+| Feature / WM (DE) | menu   | dmenu   | grid     | bar   | notes                                     |
 | ------------- | ------ | ------- | -------- | ----- | --------------------------------------------- |
-| sway          | +      | +       | +        | +     | Overlay mode - display menu at `[-p]`ointer unavailable |
+| sway          | +      | +       | +        | +     | Display menu at `[-p]`ointer unavailable      |
 | i3            | +      | +       | +        | +     |                                               |
 | Openbox       | +      | +       | +        | +     |                                               |
 | FVWM          | +      | +       | +        | +     |                                               |
-| dwm           | +      | +       | +        | +     | *see notes below                              |
-| yaxwm 0.1     | +      | +       | +        | +     | *see notes below                              |
+| dwm           | +      | +       | +        | +     |                               |
+| yaxwm 0.1     | +      | +       | +        | +     |                               |
 | qtile         | +      | +       | +        | +     | `auto_fullscreen` must be set `True`          |
-| XFCE          | +/-    | +/-     | +        | +     | `[-y]` menu/dmenu margin takes unexpected values|
+| XFCE          | +/-    | +/-     | +        | +     |                               |
 | GNOME         | -      | -       | +        | +     |                                               |
 
 **(+)** - works well; **(+/-)** - partially works; **(-)** - works wrong / does not work

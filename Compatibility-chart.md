@@ -9,7 +9,7 @@
 | FVWM          | +      | +       | +        | +     |                                               |
 | dwm           | +      | +       | +        | +     |                               |
 | yaxwm 0.1     | +      | +       | +        | +     |                               |
-| qtile         | +      | +       | +        | +     | `auto_fullscreen` must be set `True`          |
+| qtile         | +/-    | +/-     | +/-      | +/-   | primary screen only; `auto_fullscreen` must be set `True`|
 | XFCE          | +      | +       | +        | +     |                               |
 | GNOME (Xorg)  | +      | +       | +        | +     |                                               |
 

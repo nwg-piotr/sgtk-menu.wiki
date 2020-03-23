@@ -36,6 +36,10 @@ package() {
 
 ``` 
 
+# Fedora
+
+`sudo dnf install sgtk-menu`
+
 # Other distributions
 
 1. Make sure you have installed all the dependencies:

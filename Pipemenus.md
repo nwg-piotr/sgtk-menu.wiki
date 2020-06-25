@@ -21,7 +21,7 @@ For sgtk-menu the stdin input must produce a valid json [template](https://githu
 ```python
 # !/usr/bin/env python3
 
-# Simple script to find all downloaded pdf files and display sgtk-menu to open them with Evince
+# Find all downloaded pdf files and display sgtk-menu to open them with Evince
 
 from pathlib import Path
 

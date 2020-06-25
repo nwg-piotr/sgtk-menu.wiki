@@ -13,6 +13,7 @@ These pages are being updated to reflect changes coming with the 1.3.0 version. 
     - [sgtk-dmenu](./Commands-and-arguments#sgtk-dmenu)
     - [sgtk-grid (beta)](./Commands-and-arguments#sgtk-grid)
     - [positioning](./Commands-and-arguments#positioning)
+- [Pipemenus](./Pipemenus)
 - [Templates](./Templates)
     - [Appendix](./Templates#appendix)
     - [Button bar](./Templates#button-bar)

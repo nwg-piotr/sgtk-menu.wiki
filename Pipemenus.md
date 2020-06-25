@@ -26,7 +26,7 @@ For sgtk-menu the stdin input must produce a valid json [template](https://githu
 from pathlib import Path
 
 line = '['
-for path in Path('/home/piotr/Downloads').rglob('*.pdf'):
+for path in Path('/home/piotr/Pobrane').rglob('*.pdf'):
     line += '{'
     line += '"name": "%s", "exec": "evince \\"%s\\"", "icon": "evince"' % (path, path)
     line += '},'

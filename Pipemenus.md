@@ -1,4 +1,4 @@
-Since v1.4 it's possible to create sgtk-dmenu and sgtk-menu from stdin. This creates a possibility to use them together with own scripts to create dynamic content.
+Since v1.4 it's possible to create sgtk-dmenu and sgtk-menu from stdin. This opens a possibility to use them together with own scripts to create dynamic content.
 
 *Example:*
 

@@ -1,7 +1,5 @@
 Welcome to the sgtk-menu wiki!
 
-These pages are being updated to reflect changes coming with the 1.3.0 version. The [Commands and arguments](./Commands-and-arguments) section may be still out of date.
-
 - [Home](./Home)
 - [Installation](./Installation)
     - [Arch Linux](./Installation#arch-linux)

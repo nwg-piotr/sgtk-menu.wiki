@@ -9,6 +9,7 @@
     - [sgtk-dmenu](./Commands-and-arguments#sgtk-dmenu)
     - [sgtk-grid (beta)](./Commands-and-arguments#sgtk-grid)
     - [positioning](./Commands-and-arguments#positioning)
+- [Pipemenus](./Pipemenus)
 - [Templates](./Templates)
     - [Appendix](./Templates#appendix)
     - [Button bar](./Templates#button-bar)
